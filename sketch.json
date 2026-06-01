@@ -1,0 +1,26 @@
+{
+  "cpu": {
+    "fqbn": "esp32:esp32:esp32wrover",
+    "name": "",
+    "type": "serial"
+  },
+  "secrets": [
+    {
+      "name": "SECRET_Device_key_",
+      "value": ""
+    },
+    {
+      "name": "SECRET_Login_",
+      "value": ""
+    },
+    {
+      "name": "SECRET_PASS_",
+      "value": ""
+    },
+    {
+      "name": "SECRET_SSID_",
+      "value": ""
+    }
+  ],
+  "included_libs": []
+}
